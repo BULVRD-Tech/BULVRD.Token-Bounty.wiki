@@ -25,7 +25,7 @@ To help grow localized communities, local leader program will help have knowledg
     - Dedicated group chat channel to your area in BULVRD Discord
     - Mod rights in your channel
     - 25 BLVD bonus per new user join (in your area)
-        - Capped at 8,00 join bonuses
+        - Capped at 8,000 join bonuses
 
 # In-App Token Rewards
 The BULVRD app currently supports various means for earning extra BLVD for helping grow the community. This includes the following
