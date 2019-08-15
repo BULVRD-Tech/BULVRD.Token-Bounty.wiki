@@ -7,13 +7,13 @@ All BLVD token payouts will be done on a bi-weekly basis.
 5,000 BLVD per language 
 
 ## Youtube Content Share (2+ minute video)
-A given Youtube content creator can create one video per week, for up to 6 weeks. This should include your experience of using the BULVRD app, including some screen recordings of your experience.
-- 0 - 1500 Subs
+A given Youtube content creator who has over **1500** subscribers can create one video per week, for up to 6 weeks. This should include your experience of interacting with any of the BULVRD ecosystem offerings. Including BULVRD Drive apps, website, digital collectibles, or BLVD OpenSea marketplace listings.
+- 1500 - 7500 Subscribers
     - 2500 BLVD
-- 1501 - 7500 Subs
+- 7501 - 15500 Subscribers
     - 5000 BLVD
-- 7501+ Subs
-    - 7500 BLVD
+- 15501+ Subscribers
+    - 10000 BLVD
 
 ## Rideshare Program
 We are looking to continue our relationship with rideshare / last mile delivery drivers to help optimize for your day to day use. To qualify you will need to drive at least 4 hours on any given day, and be willing to provide feedback for each day of use.
@@ -21,13 +21,13 @@ We are looking to continue our relationship with rideshare / last mile delivery 
 
 ## Local Leaders
 To help grow localized communities, local leader program will help have knowledgeable drivers in a given area helping grow their local community.
-- 50 Local Leader spots available
+- 75 Local Leader spots available
     - Dedicated group chat channel to your area in BULVRD Discord
-    - Mod rights in your channel
-    - 25 BLVD bonus per new user join (in your area)
-        - Capped at 8,000 join bonuses
+    - Moderator rights in your channel
+    - 25 BLVD bonus per new user join (in Leader area using Leader referral code)
+        - Capped at 8,000 join bonuses (IE 200,000 total BLVD bonus for new joins)
 
 # In-App Token Rewards
 The BULVRD app currently supports various means for earning extra BLVD for helping grow the community. This includes the following
 - 7 BLVD per new user join using your referral code
-- 10 BLVD for each automatic social share made (Twitter)
+- 1 BLVD for each automatic social share made (Twitter) when making a road report (hazard, traffic, etc)
