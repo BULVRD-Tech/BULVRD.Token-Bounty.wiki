@@ -15,9 +15,13 @@ A given Youtube content creator who has over **1500** subscribers can create one
 - 15501+ Subscribers
     - 10000 BLVD
 
+[Submit your Youtube video here!](https://forms.gle/WXXAzFmLPvfSEg467)
+
 ## Rideshare Program
 We are looking to continue our relationship with rideshare / last mile delivery drivers to help optimize for your day to day use. To qualify you will need to drive at least 4 hours on any given day, and be willing to provide feedback for each day of use.
 - 500 BLVD per 4hr day of driving
+
+[Submit your daily driving feedback here!](https://forms.gle/4NzuLPjJtY9KpKgA8)
 
 ## Local Leaders
 To help grow localized communities, local leader program will help have knowledgeable drivers in a given area helping grow their local community.
@@ -26,6 +30,8 @@ To help grow localized communities, local leader program will help have knowledg
     - Moderator rights in your channel
     - 25 BLVD bonus per new user join (in Leader area using Leader referral code)
         - Capped at 8,000 join bonuses (IE 200,000 total BLVD bonus for new joins)
+
+[Please Click here to apply!](https://forms.gle/nfZKSASknccQmLX79)
 
 # In-App Token Rewards
 The BULVRD app currently supports various means for earning extra BLVD for helping grow the community. This includes the following
